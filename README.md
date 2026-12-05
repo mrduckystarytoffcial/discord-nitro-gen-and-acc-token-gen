@@ -1,35 +1,72 @@
-# 👁️ GhostVision OS — Touchless Air-Gesture PC Controller
+Got it—**Rana Abdullah Javed**.
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python)
-![Computer Vision](https://img.shields.io/badge/OpenCV-MediaPipe%20AI-emerald?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=for-the-badge&logo=windows)
-![License](https://img.shields.io/badge/License-MIT-cyan?style=for-the-badge)
+Here is your corrected `README.md` for **NormalGen** with **Javed** spelled properly:
 
-**GhostVision OS** turns any standard webcam into a **Minority Report-style touchless air-gesture controller** for Windows. Using real-time 21-point 3D hand landmark tracking (OpenCV + Google MediaPipe), you can move your cursor, click, scroll web pages, and capture screenshots in mid-air without touching a mouse or keyboard.
+```markdown
+# ⚡ NormalGen — Multi-Worker Browser & ADB Automation Engine
 
-Developed by **Rana Abdullah Javaid**.
+![Python](https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python)
+![Browser](https://img.shields.io/badge/Engine-Microsoft%20Edge%20%2B%20ADB-emerald?style=for-the-badge)
+![Config](https://img.shields.io/badge/Config-YAML%20Driven-cyan?style=for-the-badge)
+![Workers](https://img.shields.io/badge/Architecture-Multi--Worker%20Profiles-purple?style=for-the-badge)
 
----
+**NormalGen** is a multi-threaded browser and Android Debug Bridge (ADB) automation suite built on Python 3.13. It orchestrates isolated Microsoft Edge worker profiles, automated proxy authentication extensions, CAPTCHA solver hooks, and behavioral humanization pipelines.
 
-## ✨ Features & Air Gestures
-| Hand Gesture | PC Action | Description |
-| :--- | :--- | :--- |
-| ☝️ **Index Finger Up** | **Move Cursor** | Smoothly tracks your index fingertip across your full screen resolution |
-| 🤏 **Pinch Index + Thumb** | **Left Click** | Triggers an instant left mouse click with visual HUD confirmation |
-| 👌 **Pinch Middle + Thumb** | **Right Click** | Opens context menus anywhere on screen |
-| ✌️ **Index + Middle Up** | **Smooth Scroll** | Raise hand to scroll up; lower hand to scroll down |
-| 🖐️ **All 5 Fingers Open** | **Instant Screenshot** | Captures your full screen and saves a timestamped PNG |
+Maintained & Packaged by **Rana Abdullah Javed**.
 
 ---
 
-## 🚀 Quick Start (No Git Required)
+## 🏗️ Core Architecture & Modules
+* **`edge` (`edge.cpython-313.pyc`):** Core Microsoft Edge automation engine handling multi-worker browser sessions and isolated profile contexts.
+* **`adb_manager` (`adb_manager.cpython-313.pyc`):** Android Debug Bridge (ADB) controller for mobile device/emulator orchestration and IP rotation.
+* **`humanize` (`humanize.cpython-313.pyc`):** Behavioral humanization module that applies randomized avatars (`humanizer/avatar/`) and organic pacing to generated sessions.
+* **`pv` (`pv.cpython-313.pyc`):** Phone/profile verification handler integrated into the main pipeline.
+* **Extension & Proxy Workers (`extras/`):** Pre-configured worker extensions (`nonecap_ext_worker_0`–`4` and `_proxy_auth_ext`) for automated challenge solving and per-profile proxy authentication.
 
-1. **Download the repository:**
-   Click the green **`<> Code`** button above → **Download ZIP** and extract it to your Desktop.
+---
 
-2. **Open Command Prompt inside the extracted folder:**
-   Click the folder's top address bar, type `cmd`, and press **Enter**.
+## 📁 Project Structure
+```text
+normalgen/
+├── __pycache__/
+│   ├── adb_manager.cpython-313.pyc
+│   ├── edge.cpython-313.pyc
+│   ├── humanize.cpython-313.pyc
+│   └── pv.cpython-313.pyc
+├── config/
+│   └── config.yaml
+├── extras/
+│   ├── nonecap_ext/
+│   ├── nonecap_ext_worker_0..4/
+│   └── nonecap_profile_*/
+├── humanizer/
+│   └── avatar/
+└── README.md
 
-3. **Install dependencies & launch GhostVision OS:**
-   ```bash
-   pip install -r requirements.txt && python ghost_vision.py
+```
+
+---
+
+## ⚙️ Configuration & Setup
+
+1. **Extract the Archive:**
+Unzip `normalgen.zip` into a local working directory on Windows.
+2. **Configure Runtime Settings:**
+Open `config/config.yaml` to set your worker count, proxy credentials, API keys, and ADB preferences.
+3. **Python 3.13 Runtime:**
+Ensure **Python 3.13** is installed on your machine (compiled `.cpython-313.pyc` bytecode requires Python 3.13 to execute).
+
+---
+
+## ⚠️ Disclaimer
+
+This repository is archived and shared for **educational, reverse-engineering, and automation research purposes only**. Ensure compliance with all applicable platform Terms of Service.
+
+---
+
+## 👨‍💻 Author
+
+**Rana Abdullah Javed** — Full-Stack Web Developer, Cloud Infrastructure Engineer, Bot & Automation Developer.
+
+=
+
